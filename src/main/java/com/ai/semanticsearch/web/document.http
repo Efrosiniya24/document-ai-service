@@ -1,0 +1,85 @@
+POST http://localhost:8080/document
+Content-Type: application/json
+
+[
+  {
+    "text": "The Northern Lights, also known as aurora borealis, are natural light displays that occur in the Earth's upper atmosphere. They are caused by interactions between charged particles from the Sun and gases in the atmosphere, primarily near the polar regions. Different atmospheric gases produce different colors, including green, red, purple, and blue.",
+    "metadata": {
+      "name": "The Northern Lights",
+      "category": "astronomy",
+      "topic": "atmospheric-phenomena"
+    }
+  },
+  {
+    "text": "Coral reefs are underwater ecosystems built by colonies of tiny marine organisms called coral polyps. They provide shelter and food for thousands of marine species and protect coastlines from waves and erosion. Despite covering a relatively small portion of the ocean floor, coral reefs support an extraordinary diversity of life.",
+    "metadata": {
+      "name": "Coral Reef Ecosystems",
+      "category": "marine-life",
+      "topic": "ecosystems"
+    }
+  },
+  {
+    "text": "Honeybees communicate the location of food sources through a remarkable behavior known as the waggle dance. By moving in specific patterns and angles, a bee conveys information about the direction and distance of flowers relative to the Sun. Other bees observe this movement and use the information to find food.",
+    "metadata": {
+      "name": "How Honeybees Communicate",
+      "category": "animals",
+      "topic": "animal-behavior"
+    }
+  },
+  {
+    "text": "The water cycle describes the continuous movement of water between the Earth's surface and atmosphere. Solar energy causes water to evaporate from oceans, lakes, and rivers. Water vapor cools and condenses into clouds before returning to the surface as precipitation. Some water flows into rivers, while some infiltrates the ground.",
+    "metadata": {
+      "name": "The Water Cycle",
+      "category": "earth-science",
+      "topic": "natural-processes"
+    }
+  },
+  {
+    "text": "Black holes are regions of spacetime where gravity is so strong that nothing, not even light, can escape beyond a boundary called the event horizon. They can form when massive stars collapse under their own gravity. Although they cannot be observed directly through emitted light, scientists study them through their effects on nearby matter and radiation.",
+    "metadata": {
+      "name": "Understanding Black Holes",
+      "category": "astronomy",
+      "topic": "space-phenomena"
+    }
+  },
+  {
+    "text": "The giant panda primarily feeds on bamboo, despite belonging to the order of carnivorous mammals. Its digestive system retains characteristics of its evolutionary ancestors, which makes processing plant material relatively inefficient. As a result, pandas spend many hours each day eating large quantities of bamboo to obtain sufficient energy.",
+    "metadata": {
+      "name": "The Giant Panda",
+      "category": "animals",
+      "topic": "wildlife"
+    }
+  },
+  {
+    "text": "Volcanic eruptions occur when molten rock, gases, and other materials escape from beneath the Earth's crust. Magma rises through cracks and weaknesses in the crust due to pressure and buoyancy. Once it reaches the surface, it is called lava. Volcanic activity can create new landforms, enrich soil, and influence atmospheric conditions.",
+    "metadata": {
+      "name": "How Volcanoes Erupt",
+      "category": "earth-science",
+      "topic": "geology"
+    }
+  },
+  {
+    "text": "The migration of monarch butterflies is one of the most remarkable journeys in the animal kingdom. Millions of butterflies travel thousands of kilometers between their summer habitats in North America and overwintering sites in Mexico. Several generations participate in the annual migration, guided by environmental cues and inherited navigation mechanisms.",
+    "metadata": {
+      "name": "Monarch Butterfly Migration",
+      "category": "animals",
+      "topic": "migration"
+    }
+  },
+  {
+    "text": "The Moon influences ocean tides through its gravitational attraction. The gravitational force creates variations in sea level, producing high and low tides as the Earth rotates. The Sun also affects tides, and when the Sun, Moon, and Earth align, their combined gravitational effects produce especially strong spring tides.",
+    "metadata": {
+      "name": "How Ocean Tides Work",
+      "category": "astronomy",
+      "topic": "gravity"
+    }
+  },
+  {
+    "text": "Photosynthesis is the process through which plants, algae, and some bacteria convert light energy into chemical energy. During this process, organisms use sunlight, water, and carbon dioxide to produce sugars and release oxygen. Photosynthesis forms the foundation of most food chains and plays a crucial role in regulating atmospheric carbon dioxide.",
+    "metadata": {
+      "name": "The Science of Photosynthesis",
+      "category": "biology",
+      "topic": "plant-science"
+    }
+  }
+]

@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: Spring-AI-semantic-search
+
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      embedding:
+        model: all-minilm

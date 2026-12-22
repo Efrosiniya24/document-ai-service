@@ -1,0 +1,39 @@
+###
+POST http://localhost:8080/search
+Content-Type: application/json
+
+{
+  "query": "What causes the Northern Lights?"
+}
+
+###
+POST http://localhost:8080/search
+Content-Type: application/json
+
+{
+  "query": "How do tiny sea creatures build underwater structures that become habitats for marine animals?"
+}
+
+###
+POST http://localhost:8080/search
+Content-Type: application/json
+
+{
+  "query": "How do insects tell other members of their group where to find food?"
+}
+
+###
+POST http://localhost:8080/search
+Content-Type: application/json
+
+{
+  "query": "How does water travel from the ocean into the clouds and eventually return to the ground?"
+}
+
+###
+POST http://localhost:8080/search
+Content-Type: application/json
+
+{
+  "query": "Can anything escape from an object with extremely powerful gravitational attraction?"
+}
